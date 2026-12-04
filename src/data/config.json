@@ -1,0 +1,28 @@
+{
+  "economy": {
+    "maxEnergy": 150,
+    "startEnergy": 150,
+    "energyCost": 20,
+    "regenSeconds": 30,
+    "multiplier": {
+      "min": 2,
+      "max": 6,
+      "comboWindowMs": 4800,
+      "stepPerFind": 1
+    },
+    "baseItemPoints": 4500,
+    "speedBonusMax": 110000,
+    "speedBonusTargetSeconds": 120,
+    "starThresholds": [200000, 500000, 900000, 1400000, 2000000]
+  },
+  "tiers": [
+    { "star": 1, "items": 10, "label": "Penyelidikan Dasar" },
+    { "star": 2, "items": 14, "label": "Penyelidikan Lanjutan" },
+    { "star": 3, "items": 18, "label": "Penyelidikan Intensif" },
+    { "star": 4, "items": 20, "label": "Penyelidikan Khusus" },
+    { "star": 5, "items": 24, "label": "Olah TKP Penuh" }
+  ],
+  "analysisMs": 15000,
+  "initialRank": "Inspektur Muda",
+  "saveSchemaVersion": 7
+}

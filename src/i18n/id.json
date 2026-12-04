@@ -1,0 +1,55 @@
+{
+  "appTitle": "indoCase",
+  "caseBadge": "Kasus 1 · Bab 1",
+  "caseTitle": "Tahta Sang Raja",
+  "startButton": "Mulai Investigasi",
+  "continueButton": "Lanjutkan Kasus",
+  "nextButton": "Lanjut",
+  "profile": {
+    "heading": "Registrasi Detektif Baru",
+    "subtitle": "Lengkapi berkas keanggotaan Satuan Khusus Investigasi Jakarta sebelum menerima pengarahan kasus pertama Anda.",
+    "nameLabel": "Nama Detektif",
+    "namePlaceholder": "Masukkan nama Anda (mis. Aditya Pratama)",
+    "rankLabel": "Pangkat Awal",
+    "submitButton": "Terima Lencana & Lanjut"
+  },
+  "tkp": {
+    "prepTitle": "Persiapan Olah TKP A",
+    "prepSubtitle": "Ruang Kerja Sang Raja — Kediaman Hendra Wijaya, Menteng",
+    "chooseTier": "Pilih Target Tingkat Investigasi",
+    "energyCostNote": "Biaya masuk TKP",
+    "insufficientEnergy": "Energi tidak cukup (butuh minimal 20 energi). Tunggu regenerasi 30 detik per poin.",
+    "startTkp": "Masuk ke TKP A",
+    "goToLab": "Ke Ruang Lab & Bukti",
+    "foundLabel": "Benda Ditemukan",
+    "targetListTitle": "Daftar Barang Target",
+    "wrongClickToast": "Bukan target! Multiplier turun.",
+    "comboLabel": "Combo",
+    "exitScene": "Keluar TKP"
+  },
+  "lab": {
+    "title": "Pusat Lab Forensik & Bukti",
+    "subtitle": "Gunakan bintang hasil olah TKP untuk memeriksa barang bukti kunci di laboratorium spesialis.",
+    "analyzeButton": "Periksa Bukti",
+    "analyzingLabel": "Sedang Menganalisis...",
+    "analyzedLabel": "Analisis Selesai",
+    "uncollectedLabel": "Belum Ditemukan di TKP",
+    "notEnoughStars": "Bintang kurang — ulangi Olah TKP untuk mengumpulkan bintang",
+    "cluesProgress": "Petunjuk Kunci Terbuka",
+    "viewSuspects": "Buka Berkas Tersangka",
+    "replayTkp": "Kembali ke TKP A"
+  },
+  "suspects": {
+    "title": "Daftar Tersangka — Bab 1",
+    "subtitle": "Ketiga orang di bawah memiliki akses dan keterkaitan dengan Hendra Wijaya. Masing-masing mengklaim alibi kuat; interogasi mendalam menanti di Bab 2.",
+    "alibiLabel": "Alibi Sementara",
+    "motiveLabel": "Catatan Awal",
+    "finishChapter": "Tutup Berkas Bab 1"
+  },
+  "chapterEnd": {
+    "title": "Bab 1 Selesai",
+    "subtitle": "Tiga petunjuk kunci telah diamankan dan tiga tersangka utama teridentifikasi. Siapakah dalang di balik Tahta Sang Raja?",
+    "continueNote": "Nantikan kelanjutan interogasi dan pengungkapan pelaku di Bab 2.",
+    "playTkpAgain": "Ulangi TKP A (Cari Skor Tertinggi)"
+  }
+}

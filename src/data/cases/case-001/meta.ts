@@ -1,0 +1,80 @@
+import type { CharacterData, CaseData } from '../../../types/game';
+
+export const CASE_001_META: Pick<
+  CaseData,
+  'id' | 'chapter' | 'title' | 'subtitle' | 'victim'
+> = {
+  id: 'case-001',
+  chapter: 1,
+  title: 'Tahta Sang Raja',
+  subtitle: 'Pembakaran Misterius Miliarder Jakarta',
+  victim: {
+    name: 'Bambang',
+    title: 'Pengusaha Sawit & Saham',
+    location: 'Ruang Kerja, Bandung',
+    timeOfDeath: 'Diperkirakan 23:15 WIB',
+  },
+};
+
+export const CASE_001_CHARACTERS: CharacterData[] = [
+  {
+    id: 'ferdy',
+    name: 'Ferdy Irwan',
+    role: 'Kepala Detektif',
+    department: 'Satgas Investigasi Khusus',
+    portrait: 'ferdy',
+    accentColor: '#f59e0b',
+    bio: 'Pemimpin tim investigasi dengan pengalaman 15 tahun menangani kasus pembunuhan berprofil tinggi di Jakarta.',
+    assistName: 'Insting Detektif',
+    assistDesc: 'Menyorot 1 benda aktif di TKP selama 3,5 detik.',
+    partnerPerkLabel: '25% peluang skor akhir ×2',
+  },
+  {
+    id: 'tear',
+    name: 'Dr. Tear .TA',
+    role: 'Ahli Autopsi',
+    department: 'Kedokteran Forensik',
+    portrait: 'tear',
+    accentColor: '#38bdf8',
+    bio: 'Dokter patologi forensik paling teliti. Mampu membaca luka tersembunyi di balik trauma berat.',
+    assistName: 'Analisis Tenang',
+    assistDesc: 'Menghentikan timer maju sementara selama 6 detik.',
+    partnerPerkLabel: 'Bonus waktu cepat +25%',
+  },
+  {
+    id: 'gheeia',
+    name: 'Dr. Gheeia',
+    role: 'Ahli Forensik',
+    department: 'Puslabfor Kimia & Jejak',
+    portrait: 'gheeia',
+    accentColor: '#fb7185',
+    bio: 'Spesialis toksikologi, residu bahan kimia, dan identifikasi jejak mikroskopis TKP.',
+    assistName: 'Lampu UV',
+    assistDesc: 'Menyorot 1 benda aktif dengan pendar UV terang.',
+    partnerPerkLabel: 'Skor temuan benda +20%',
+  },
+  {
+    id: 'lissio',
+    name: 'Lissio',
+    role: 'Ahli IT & Siber',
+    department: 'Forensik Digital',
+    portrait: 'lissio',
+    accentColor: '#22d3ee',
+    bio: 'Pakar pemulihan data terbakar, log smart-lock, dan rekaman CCTV.',
+    assistName: 'Pemindai Siber',
+    assistDesc: 'Menemukan & mengambil 1 benda aktif secara otomatis.',
+    partnerPerkLabel: 'Jendela combo +1,5 detik',
+  },
+  {
+    id: 'tegy',
+    name: 'Tegy',
+    role: 'Polisi Lapangan',
+    department: 'Unit Pengamanan TKP',
+    portrait: 'tegy',
+    accentColor: '#60a5fa',
+    bio: 'Petugas taktis pertama di lokasi yang mengamankan garis polisi dan perimeter.',
+    assistName: 'Kunci Combo',
+    assistDesc: 'Menahan combo multiplier agar tidak turun selama 8 detik.',
+    partnerPerkLabel: 'Combo awal langsung ×3',
+  },
+];
